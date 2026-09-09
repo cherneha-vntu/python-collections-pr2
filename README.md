@@ -33,17 +33,23 @@ $ python3 task1.py
 [2, 3, 4, 5, 6]
 ```
 
+![Execution demonstration](screenshot1.png)
+
 **Task 2 (`task2.py`)**
 ```text
 $ python3 task2.py
 ('apple', 'banana', 'cherry', 'orange')
 ```
 
+![Execution demonstration](screenshot2.png)
+
 **Task 3 (`task3.py`)**
 ```text
 $ python3 task3.py
 {1, 3, 4}
 ```
+
+![Execution demonstration](screenshot3.png)
 
 ## Contributing
 
