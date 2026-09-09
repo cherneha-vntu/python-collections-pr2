@@ -1,16 +1,21 @@
-# Practical Work 2: Complex Data Types
+# Practical Work 2: Collections in Python
 
 This project is a practical work for the "Object-Oriented Programming" course.
 
 ## Description
 
-The main objective of this practice is to master the skills of working with complex data structures in Python, including lists, tuples, and sets.
+The main objective of this practice is to learn how to create and use lists, tuples, and sets, as well as how to add, remove, and modify their elements.
 
 ## Programs Included
 
-- **`task1.py`**: Demonstrates basic list operations, including appending elements, extending, and searching for specific values.
-- **`task2.py`**: Demonstrates tuple creation, packing/unpacking, and proves tuple immutability.
-- **`task3.py`**: Performs mathematical set operations like intersection, union, and difference between multiple sets.
+### 1. Working with Lists (`task1.py`)
+Creates a list of numbers from 1 to 5. The `append(6)` method adds a six to the end. The `pop(0)` method removes the element at index 0 (which is the first element — one). Alternatively, `del my_list[0]` could be used.
+
+### 2. Working with Tuples (`task2.py`)
+Tuples in Python are **immutable**. Therefore, directly adding 'orange' to it is impossible. The program first converts the tuple into a list using `list()`, adds the element using `append()`, and then converts it back into a tuple using `tuple()`.
+
+### 3. Working with Sets (`task3.py`)
+Creates a set (`set`). New elements are added using the `add()` method. An element is removed using the `remove()` method. It is important to remember that sets do not have indices and do not preserve order, and the `remove()` method will throw an error if such an element does not exist (unlike the `discard()` method).
 
 ## How to Compile and Run
 
@@ -22,10 +27,22 @@ python3 task1.py
 
 ## Example Usage
 
-Example run of **`task1.py`**:
+**Task 1 (`task1.py`)**
 ```text
-Початковий список: [10, 20, 30, 40]
-Додано 50: [10, 20, 30, 40, 50]
+$ python3 task1.py
+[2, 3, 4, 5, 6]
+```
+
+**Task 2 (`task2.py`)**
+```text
+$ python3 task2.py
+('apple', 'banana', 'cherry', 'orange')
+```
+
+**Task 3 (`task3.py`)**
+```text
+$ python3 task3.py
+{1, 3, 4}
 ```
 
 ## Contributing
